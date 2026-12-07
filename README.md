@@ -11,7 +11,7 @@ CS junior at **Arizona State University** (Tempe), graduating December 2027. I l
 ## Things I've built
 
 - **[SafeWalk](https://github.com/DeepKalathiya/SafeWalk)**: a live full-stack web app that scores campus walking routes by safety (FastAPI · React · PostgreSQL). [Try it »](https://safe-walk-two.vercel.app)
-- **FloorVision** *(internship, private)*: a pipeline converting 2D floor plans into browser-viewable 3D models.
+- **FloorVision** *(INTERNSHIP)*: a pipeline converting 2D floor plans into browser-viewable 3D models.
 - **Wild Wild West**: a p5.js browser game designed to help rebuild fine motor skills.
 
 ## Tech I reach for
