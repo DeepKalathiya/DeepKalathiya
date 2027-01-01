@@ -1,10 +1,10 @@
-# Hi, I'm Deep Kalathiya 👋
+# Hi, I'm Deep Kalathiya 
 
 CS junior at **Arizona State University** (Tempe), graduating December 2027. I like building things people actually use — full-stack apps, a bit of computer vision, and the occasional browser game.
 
-🔭 **Right now:** shipping SafeWalk and looking for software engineering internships / co-ops for 2027.
+**Right now:** shipping SafeWalk and looking for software engineering internships / co-ops for 2027.
 
-🌐 [Portfolio](https://deepkalathiya.github.io) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/deep-kalathiya-3a6930287/) &nbsp;·&nbsp; 📫 11deepkalathiya@gmail.com
+[Portfolio](https://deepkalathiya.github.io) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/deep-kalathiya-3a6930287/) &nbsp;·&nbsp; 📫 11deepkalathiya@gmail.com
 
 ---
 
